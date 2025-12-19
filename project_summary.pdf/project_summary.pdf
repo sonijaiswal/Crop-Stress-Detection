@@ -1,0 +1,34 @@
+Image-Based Crop Stress Detection Using Deep
+
+Learning for Precision Agriculture
+
+Problem Statement: Early detection of crop stress is critical for improving agricultural productivity
+and reducing inefficient use of fertilizers and resources. Nutrient stress, particularly nitrogen
+deficiency, often manifests through subtle visual symptoms such as leaf discoloration and texture
+changes, which are difficult to identify accurately through manual inspection.
+
+Objective: To develop a computer vision–based deep learning system capable of identifying crop
+stress conditions from leaf images and supporting data-driven decision-making in precision
+agriculture.
+
+Dataset: Publicly available plant leaf image datasets containing healthy and stressed samples.
+Images were preprocessed using resizing, normalization, and data augmentation.
+
+Methodology: CNN-based classification using PyTorch with transfer learning
+(ResNet/EfficientNet). Performance evaluated using accuracy, precision, recall, F1-score, and
+confusion matrix.
+
+Results: The model successfully distinguished healthy and stressed leaves, demonstrating the
+feasibility of image-based crop stress detection using deep learning.
+
+Tools & Technologies: Python, PyTorch, OpenCV, NumPy, Pandas, Matplotlib.
+
+Relevance to Precision Agriculture: Supports early stress detection, optimized fertilizer usage,
+and scalable crop monitoring.
+
+Future Work: Extension toward nitrogen stress detection, multispectral imagery integration, and
+UAV/robot-based field deployment.
+Future work will focus on extending this framework toward nitrogen stress detection by incorporating 
+domain-specific labeling and spectral features. 
+The model can be adapted for multispectral or hyperspectral imagery and integrated with UAV or
+ robotic platforms for real-time crop monitoring in precision agriculture systems.
